@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>KenciBlack RD</title>
+    <style>
+        body, html {
+            margin: 0;
+            padding: 0;
+            height: 100%;
+            width: 100%;
+            overflow: hidden;
+            background-color: #000;
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+        }
+
+        /* El contenedor ocupa todo el alto para que el iframe esté detrás */
+        .main-wrapper {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 1;
+        }
+
+        iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+
+        /* Barra de WhatsApp GRANDE para TAPAR los botones de la app */
+        .btn-wa-bar {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            /* Altura aumentada para cubrir Share, Like y Remix */
+            height: 110px; 
+            background-color: #25D366;
+            color: white;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            padding: 0 25px;
+            box-sizing: border-box;
+            z-index: 999999; /* Siempre por encima de todo */
+            box-shadow: 0 -5px 15px rgba(0,0,0,0.5);
+        }
+
+        /* Icono de WhatsApp */
+        .wa-icon {
+            width: 55px;
+            height: 55px;
+            background-image: url('https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg');
+            background-size: contain;
+            background-repeat: no-repeat;
+            margin-right: 20px;
+            flex-shrink: 0;
+        }
+
+        /* Contenedor de textos */
+        .wa-content {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .wa-title {
+            font-size: 22px;
+            font-weight: bold;
+            margin: 0;
+            line-height: 1.2;
+        }
+
+        .wa-desc {
+            font-size: 14px;
+            opacity: 0.9;
+            margin-top: 4px;
+        }
+
+        .btn-wa-bar:active {
+            filter: brightness(0.9);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="main-wrapper">
+        <iframe 
+            src="https://medo.dev/apps/app-bdvosjjsbt35" 
+            allow="camera *; microphone *; autoplay; encrypted-media; fullscreen; web-share"
+            sandbox="allow-forms allow-modals allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts"
+            referrerpolicy="no-referrer"
+            allowfullscreen>
+        </iframe>
+    </div>
+
+    <a href="https://wa.me/18292844825" class="btn-wa-bar">
+        <div class="wa-icon"></div>
+        <div class="wa-content">
+            <div class="wa-title">Chatea con nosotros por WhatsApp</div>
+            <div class="wa-desc">Estamos en línea para ayudarte ahora mismo</div>
+        </div>
+    </a>
+
+</body>
+</html>
